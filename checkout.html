@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leaf &amp; Co | Checkout</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">Leaf &amp; Co</a>
+      <div class="nav-links">
+        <a id="nav-shop" href="index.html">Shop</a>
+        <a id="nav-cart" href="cart.html">Cart <span id="cart-count" class="badge">(0)</span></a>
+      </div>
+    </div>
+  </nav>
+  <main class="container">
+    <h1 id="page-title">Checkout</h1>
+    <form id="checkout-form" class="card form" novalidate>
+      <div class="field">
+        <label for="full-name">Full name</label>
+        <input id="full-name" type="text" autocomplete="name">
+        <p id="full-name-error" class="error"></p>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" type="text" autocomplete="email">
+        <p id="email-error" class="error"></p>
+      </div>
+      <div class="field">
+        <label for="address">Address</label>
+        <input id="address" type="text" autocomplete="street-address">
+        <p id="address-error" class="error"></p>
+      </div>
+      <button id="place-order" class="button" type="submit">Place order</button>
+    </form>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leaf &amp; Co | Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">Leaf &amp; Co</a>
+      <div class="nav-links">
+        <a id="nav-shop" href="index.html">Shop</a>
+        <a id="nav-cart" href="cart.html">Cart <span id="cart-count" class="badge">(0)</span></a>
+      </div>
+    </div>
+  </nav>
+  <main class="container">
+    <h1 id="page-title">Your cart</h1>
+    <p id="cart-empty" class="empty" hidden>Your cart is empty</p>
+    <div id="cart-items"></div>
+    <div id="cart-summary" class="summary" hidden>
+      <p class="total-line">Subtotal: <strong id="cart-subtotal">$0.00</strong></p>
+      <a id="checkout-button" class="button" href="checkout.html">Proceed to checkout</a>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
